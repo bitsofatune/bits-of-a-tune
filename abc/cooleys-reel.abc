@@ -1,19 +1,14 @@
-
-X: 50
-T:Cooley's reel
-R:Reel
-B:Fiddler's Fakebook
-S:My arrangement from various sources
-Z:Transcription, arrangement, chords:Mike Long
-M:C|
-L:1/8
-K:D
-D2|\
-"Em"EBBA B2EB|B2AB dBAG|"D"(3(FED) AD BDAD|(3(FED) FA dAFD|\
-"Em"EBBA B2EB|
-B2AB defg|"D"afec "G"dBAF|"D"DEFD "Em"E2:|\
-|:gf|\
-"Em"eB~B2 egfg|eB~B2 gedB|
-"D"(3(ABA) FA DAFA|BAFA defg|\
-"Em"eB~B2 eBgB|eB~B2 defg|"D"afec "G"dBAF|"D"DEFD "Em"E2:|
-
+X:025
+T: Cooley's Reel
+T:Tulla Reel
+T:Luttrell's Pass
+T:Put the Cake in the Dresser
+R: reel
+M: 4/4
+L: 1/8
+Q:1/4=180
+K: Edor
+FD|:!segno!"Em"EBBA B2 EB|B2 AB dBAG|"D"(3FED AD BDAD|FDFA dAFD|
+"Em (CM7)"EBBA B2 EB|B2 AB defg|"D"af"(Em)"ge "(Bm)"dB"(F#m)"AF|1 "D (Bm)"DEFD "Em"EGFD:|2"D (Bm)" DEFD "Em"Egfg||
+|:"Em"eB (3BBB eBgB|eB (3BBB gedB|"D"A2FA dAFB|ADFA Bcdf|
+"Em (CM7)"eB (3BBB eBgB|edBc defg|"D"af"(Em)"ge "(G)"dB"(Bm)"AF|1 "D"DEFD "Em"Egfg:|2 "_D.S. ad lib.""^last x to coda""D"DEFD "Em"EGFD||!coda!E8|]

@@ -1,0 +1,1 @@
+Version 6: Added the simple heading "Inspiration" immediately above the Heaney epigram, styled consistently with other section eyebrows. Illustrations, text, repertory, and functionality otherwise unchanged.

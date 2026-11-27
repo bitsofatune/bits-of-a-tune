@@ -441,8 +441,28 @@ async function openTune(t) {
       "No local ABC file was matched to this entry.";
   }
 
+  // Print-friendly standard notation, with browser Save as PDF option.
+  const printTools = document.createElement("div");
+  printTools.className = "print-tools";
+  if (t.abc) {
+    const printLink = document.createElement("a");
+    printLink.href = "print.html?abc=" + encodeURIComponent(t.abc);
+    printLink.target = "_blank";
+    printLink.rel = "noopener";
+    printLink.textContent = "Print notation / Save as PDF";
+    printTools.appendChild(printLink);
+  }
+  if (t.pdf && safeUrl(t.pdf)) {
+    const pdfLink = document.createElement("a");
+    pdfLink.href = encodeURI(t.pdf);
+    pdfLink.target = "_blank";
+    pdfLink.rel = "noopener";
+    pdfLink.textContent = "Download existing PDF";
+    printTools.appendChild(pdfLink);
+  }
+  $("links").appendChild(printTools);
   // Additional resources.
-  addLink($("links"), "Sheet music PDF", t.pdf);
+
 
   if (!youtubeId(t.video1)) {
     addLink(
@@ -528,6 +548,7 @@ fetch("repertory.json")
     makeOptions("status", "status");
 
     render();
+    window.dispatchEvent(new Event("repertory-loaded"));
   })
   .catch(error => {
     $("count").textContent =
@@ -536,3 +557,12 @@ fetch("repertory.json")
 
     console.error(error);
   });
+
+// Deep link to a tune from the home-page story.
+const requestedTune = new URLSearchParams(location.search).get("tune");
+if (requestedTune) {
+  window.addEventListener("repertory-loaded", () => {
+    const target = tunes.find(t => t.title.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "") === requestedTune.replace(/[^a-z0-9]/g, ""));
+    if (target) openTune(target);
+  });
+}

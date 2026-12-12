@@ -43,3 +43,6 @@
 
 /* Section heading for the Heaney epigram */
 .inspiration-heading { text-align: center; margin-bottom: 1.25rem; }
+
+/* Version 7: watercolor edition */
+.hero{grid-template-columns:1.45fr 1fr;min-height:0}.hero-photo{background:#e9dfc9;min-height:0;display:flex;align-items:center}.hero-photo img{display:block;width:100%;height:auto}.hero-copy{padding:clamp(28px,4vw,65px)}.inspiration-layout{display:grid;grid-template-columns:minmax(150px, .36fr) 1fr;gap:30px;align-items:center;margin-top:38px}.inspiration-layout .story-box{margin:0}.knot{margin:0}.knot img{width:100%;display:block;border-radius:4px}.knot figcaption{font-size:12px;color:var(--muted);margin-top:8px}.art-strip{max-width:1180px;margin:0 auto 65px;padding:0 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.art-strip img{width:100%;height:250px;object-fit:contain;background:#eee8da;border-radius:4px}.repertory-intro{grid-template-columns:1fr 1fr}.repertory-intro img{height:auto;object-fit:contain}.repertory-art{max-width:380px;margin:0 auto 40px;padding:0 24px}.repertory-art img{width:100%;border-radius:4px}@media(max-width:760px){.hero,.inspiration-layout,.repertory-intro{grid-template-columns:1fr}.knot{max-width:220px;margin:auto}.art-strip{gap:8px}.art-strip img{height:130px}}

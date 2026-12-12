@@ -1,0 +1,1 @@
+Version 7: Updated spreadsheet and local ABC/PDF assets; new watercolor layout; original homepage prose retained. Existing playback and print code unchanged. Browser playback and external recording URLs not live-tested.

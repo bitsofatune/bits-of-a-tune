@@ -1,4 +1,4 @@
-Entries: 35
-ABC matches: 35
-PDF matches: 9
-Grace uses the G-major arrangement; an A-major version is also included in abc/.
+Entries: 40
+ABC matches: 40
+PDF links: 9
+Grace uses A major as in updated spreadsheet. Carrickfergus G and C are separate entries.
